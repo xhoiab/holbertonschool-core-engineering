@@ -5,4 +5,4 @@ for letter in string.ascii_lowercase:
     if letter == "q" or letter == "e":
         continue
     alphabet += letter
-print("{}".format(alphabet))
+print("{}".format(alphabet), end="")
