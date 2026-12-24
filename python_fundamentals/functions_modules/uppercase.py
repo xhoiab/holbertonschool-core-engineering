@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+from unittest import result
+
+
 def uppercase(str):
     result = ""
 
@@ -7,5 +10,4 @@ def uppercase(str):
             result += chr(ord(char) - 32)
         else:
             result += char
-
-    print(result)
+    print("{}".format(result))
