@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-from unittest import result
+import unittest
 
 
 def uppercase(str):
